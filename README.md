@@ -44,7 +44,7 @@ More at [ezekielebuetse.com](https://ezekielebuetse.com).
 
 ### Certifications
 
-Microsoft Certified: Power BI Data Analyst Associate (PL-300) · Master Data Scientist Programme (10Alytics) · PMP · CompTIA Security+ · CompTIA Network+ · ITIL Foundation
+Microsoft Certified: Power BI Data Analyst Associate (PL-300) · PMP · CompTIA Security+ · CompTIA Network+ · ITIL Foundation
 
 ---
 
